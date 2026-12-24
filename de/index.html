@@ -247,7 +247,11 @@
   .cod form button[disabled]{opacity:.6}
   .clave{white-space:nowrap;font-size:clamp(17px,5.6vw,26px)!important;letter-spacing:.04em!important;padding-left:8px!important;padding-right:8px!important}
   .card h3{overflow-wrap:anywhere;hyphens:auto}
-  .pdfthumb[src$="/t/organizador.jpg"],.pdfthumb[src$="/t/finanzas.jpg"]{object-fit:contain!important;object-position:center!important;background:#fff}
+  .pdfthumb[src$="/t/organizador.jpg"],.pdfthumb[src$="/t/finanzas.jpg"],.pdfthumb[src$="-guia.jpg"]{object-fit:contain!important;object-position:center!important;background:#fff}
+  /* página de entrega: centrada a lo ancho en la compu */
+  .pag.fija{flex:1 1 100%;width:100%;min-width:0}
+  .pag.fija .card h3{display:block;-webkit-line-clamp:none;overflow:visible;hyphenate-limit-chars:13 5 5}
+  @media(min-width:681px){.pag.fija .in>.cgrid:not(:has(.card:nth-child(5))){grid-template-columns:repeat(auto-fit,170px);justify-content:center}}
 </style>
 <style>.card .dl{font-size:13px;gap:6px;padding:9px 8px}.card .dl svg{flex:none;width:15px;height:15px}.card .body h3{hyphens:auto;hyphenate-limit-chars:12 5 5;overflow-wrap:anywhere;font-size:13.5px;-webkit-line-clamp:3}</style><style>#announce{display:none!important}</style><meta name="robots" content="noindex">
 </head>
